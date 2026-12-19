@@ -55,9 +55,10 @@ const LENSES = [
     target: 'experience',
     icon: Flame,
     summary:
-      'Pursuing B.Tech. in Mechanical Engineering at NIT Patna (8.25 CGPA) with an FTE offer as an Advanced Technology Engineer at Accenture; led a winning team to qualify for Smart India Hackathon 2025 and serves as PR Lead at ISIE NITP-SRA.',
+      'Pursuing B.Tech. in Mechanical Engineering at NIT Patna (8.25 CGPA) with an FTE offer as an Advanced Technology Engineer at Accenture and a paid internship offer at IISc Bangalore starting Jan 5, 2027; led a team to qualify for SIH 2025 and serves as PR Lead at ISIE NITP-SRA.',
     badges: [
       'Accenture FTE · Adv. Tech Engineer',
+      'IISc Bangalore · Paid Intern (Jan 5, 2027)',
       'NIT Patna ’27 · 8.25 CGPA',
       'SIH 2025 Qualifier Team Lead',
       'PR Lead · ISIE NITP-SRA',
