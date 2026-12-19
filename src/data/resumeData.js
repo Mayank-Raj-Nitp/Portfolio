@@ -4,16 +4,17 @@ export const PROFILE = {
   tagline: 'AI/ML Engineer & C++ Systems Builder',
   subtitle: 'B.Tech. Mechanical Engineering @ NIT Patna ’27',
   headlineRoles: [
+    'Incoming Advanced Technology Engineer @ Accenture (FTE)',
     'AI/ML Intern @ Brevton Infotech',
     'C++ Discrete-Event Systems Builder',
     'Deep Learning Top 5% (IIT Ropar)',
     'LeetCode 1758 · Top 10.3% Global',
     'Smart India Hackathon 2025 Qualifier',
   ],
-  bio: 'Engineering undergraduate at National Institute of Technology, Patna bridging rigorous algorithmic problem-solving (450+ DSA, 1758 LeetCode) with production-minded Machine Learning (XGBoost, LSTM) and low-level C++ discrete-event simulation.',
+  bio: 'Engineering undergraduate at National Institute of Technology, Patna holding a Full-Time (FTE) offer as an Advanced Technology Engineer at Accenture, bridging rigorous algorithmic problem-solving (450+ DSA, 1758 LeetCode) with Machine Learning (XGBoost, LSTM) and C++ discrete-event simulation.',
   photo: '/mayank-raj.jpg',
   location: 'Patna, India',
-  availability: 'Open to AI/ML & SWE Internships / Roles',
+  availability: 'FTE Offer · Advanced Technology Engineer @ Accenture',
   contact: {
     phone: '+91-9608774243',
     email: 'mayankr.ug23.me@nitp.ac.in',
@@ -32,6 +33,18 @@ export const HERO_METRICS = [
 ];
 
 export const EXPERIENCE = [
+  {
+    id: 'accenture',
+    role: 'Advanced Technology Engineer',
+    organization: 'Accenture',
+    period: 'FTE Offer',
+    mode: 'Full-Time',
+    badge: 'FTE Offer',
+    highlights: [
+      'Secured a Full-Time Employment (FTE) offer from Accenture for the Advanced Technology Engineer role.',
+    ],
+    metrics: ['Full-Time Offer', 'Advanced Technology Engineer', 'Accenture'],
+  },
   {
     id: 'brevton',
     role: 'AI/ML Intern',
@@ -216,6 +229,7 @@ export const LEADERSHIP = [
 ];
 
 export const MARQUEE_ITEMS = [
+  'ACCENTURE FTE · ADVANCED TECH ENGINEER',
   'C++ SYSTEMS',
   'XGBOOST RANKING',
   'LSTM DEEP LEARNING',
