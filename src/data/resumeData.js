@@ -5,16 +5,17 @@ export const PROFILE = {
   subtitle: 'B.Tech. Mechanical Engineering @ NIT Patna ’27',
   headlineRoles: [
     'Incoming Advanced Technology Engineer @ Accenture (FTE)',
+    'Paid Intern Offer @ IISc Bangalore (Jan 5, 2027)',
     'AI/ML Intern @ Brevton Infotech',
     'C++ Discrete-Event Systems Builder',
     'Deep Learning Top 5% (IIT Ropar)',
     'LeetCode 1758 · Top 10.3% Global',
     'Smart India Hackathon 2025 Qualifier',
   ],
-  bio: 'Engineering undergraduate at National Institute of Technology, Patna holding a Full-Time (FTE) offer as an Advanced Technology Engineer at Accenture, bridging rigorous algorithmic problem-solving (450+ DSA, 1758 LeetCode) with Machine Learning (XGBoost, LSTM) and C++ discrete-event simulation.',
+  bio: 'Engineering undergraduate at National Institute of Technology, Patna holding an FTE offer as an Advanced Technology Engineer at Accenture and a paid internship offer at IISc Bangalore (starting Jan 5, 2027), bridging algorithmic problem-solving (450+ DSA, 1758 LeetCode) with Machine Learning (XGBoost, LSTM) and C++ discrete-event simulation.',
   photo: '/mayank-raj.jpg',
   location: 'Patna, India',
-  availability: 'FTE Offer · Advanced Technology Engineer @ Accenture',
+  availability: 'FTE @ Accenture · Paid Intern @ IISc Bangalore',
   contact: {
     phone: '+91-9608774243',
     email: 'mayankr.ug23.me@nitp.ac.in',
@@ -44,6 +45,18 @@ export const EXPERIENCE = [
       'Secured a Full-Time Employment (FTE) offer from Accenture for the Advanced Technology Engineer role.',
     ],
     metrics: ['Full-Time Offer', 'Advanced Technology Engineer', 'Accenture'],
+  },
+  {
+    id: 'iisc',
+    role: 'Paid Internship Offer',
+    organization: 'IISc Bangalore',
+    period: 'Starting January 5, 2027',
+    mode: 'Bengaluru',
+    badge: 'Paid Internship Offer',
+    highlights: [
+      'Secured a paid internship offer at IISc Bangalore, starting January 5, 2027.',
+    ],
+    metrics: ['Paid Internship', 'IISc Bangalore', 'Starts Jan 5, 2027'],
   },
   {
     id: 'brevton',
@@ -230,6 +243,7 @@ export const LEADERSHIP = [
 
 export const MARQUEE_ITEMS = [
   'ACCENTURE FTE · ADVANCED TECH ENGINEER',
+  'IISC BANGALORE · PAID INTERN (JAN 2027)',
   'C++ SYSTEMS',
   'XGBOOST RANKING',
   'LSTM DEEP LEARNING',
